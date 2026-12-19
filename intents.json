@@ -1,0 +1,101 @@
+
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": [
+        "hello",
+        "hi",
+        "hey",
+        "good morning",
+        "good evening",
+        "how are you"
+      ],
+      "responses": [
+        "Hello! How can I help you today?",
+        "Hi there! What would you like to know?",
+        "Hey! I'm your AI assistant."
+      ]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": [
+        "bye",
+        "goodbye",
+        "see you later",
+        "exit"
+      ],
+      "responses": [
+        "Goodbye! Have a great day.",
+        "See you soon!"
+      ]
+    },
+    {
+      "tag": "thanks",
+      "patterns": [
+        "thank you",
+        "thanks",
+        "thanks a lot"
+      ],
+      "responses": [
+        "You're welcome!",
+        "Happy to help."
+      ]
+    },
+    {
+      "tag": "name",
+      "patterns": [
+        "what is your name",
+        "who are you",
+        "tell me about yourself"
+      ],
+      "responses": [
+        "I'm Nova, an AI chat assistant built using Python and NLP."
+      ]
+    },
+    {
+      "tag": "nlp",
+      "patterns": [
+        "what is nlp",
+        "explain natural language processing",
+        "meaning of nlp"
+      ],
+      "responses": [
+        "Natural Language Processing is a branch of AI that helps computers understand human language."
+      ]
+    },
+    {
+      "tag": "python",
+      "patterns": [
+        "what is python",
+        "explain python",
+        "why use python"
+      ],
+      "responses": [
+        "Python is a high-level programming language used in AI, web development, and data science."
+      ]
+    },
+    {
+      "tag": "machine_learning",
+      "patterns": [
+        "what is machine learning",
+        "explain ml",
+        "meaning of machine learning"
+      ],
+      "responses": [
+        "Machine learning is a branch of AI that allows computers to learn patterns from data."
+      ]
+    },
+    {
+      "tag": "project",
+      "patterns": [
+        "explain this project",
+        "what is this chatbot project",
+        "how does this assistant work"
+      ],
+      "responses": [
+        "This project uses NLP and machine learning to understand user questions and generate suitable responses."
+      ]
+    }
+  ]
+}
